@@ -1,0 +1,6 @@
+{
+  "name": "ReSell – Second-Hand Marketplace",
+  "description": "Buy and sell pre-owned electronics, furniture, books, and studio gear directly with verified community members on ReSell.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
